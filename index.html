@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Chichi ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        color: #fff;
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding: 40px 20px;
+        max-width: 800px;
+        margin: auto;
+        text-align: center;
+        animation: fadeIn 2s ease-in;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 1.2em;
+        line-height: 1.8;
+        margin: 20px 0;
+    }
+
+    .heart {
+        font-size: 2em;
+        animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+        0% { transform: scale(1); }
+        25% { transform: scale(1.2); }
+        50% { transform: scale(1); }
+        75% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section {
+        margin-top: 50px;
+    }
+
+    .button {
+        margin-top: 30px;
+        padding: 15px 25px;
+        border: none;
+        border-radius: 30px;
+        background: white;
+        color: #ee9ca7;
+        font-size: 1em;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .button:hover {
+        transform: scale(1.1);
+        background: #ffe6ea;
+    }
+
+    .hidden {
+        display: none;
+        margin-top: 20px;
+        font-size: 1.2em;
+    }
+
+    .signature {
+        margin-top: 80px;
+        font-size: 1.1em;
+        opacity: 0.9;
+    }
+
+    .spiderman {
+        margin-top: 10px;
+        font-size: 1em;
+        opacity: 0.8;
+        font-style: italic;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hey Chichi ❤️</h1>
+    <div class="heart">💗</div>
+
+    <p>
+        I don’t think I say this enough in the way you truly deserve to hear it…  
+        but I need you to know something, clearly and gently—
+    </p>
+
+    <p>
+        I’m here.  
+        Not halfway. Not sometimes. Not when it’s easy.  
+        I’m here for real.
+    </p>
+
+    <div class="section">
+        <p>
+            I know I’m not perfect.  
+            I know there are moments I might feel distant, confusing, or even quiet…
+        </p>
+
+        <p>
+            But none of that changes one thing:
+            <br><br>
+            <strong>I choose you.</strong>
+        </p>
+
+        <p>
+            Not just when things feel good…  
+            but when things are messy, complicated, and uncertain too.
+        </p>
+    </div>
+
+    <div class="section">
+        <p>
+            You matter to me in a way that’s hard to explain without sounding dramatic…  
+            but it’s real.
+        </p>
+
+        <p>
+            You’re not just “someone I like.”  
+            You’re someone I feel calm with…  
+            someone I think about…  
+            someone I don’t want to lose.
+        </p>
+    </div>
+
+    <div class="section">
+        <p>
+            And if you ever feel unsure…  
+            if your mind starts telling you things that make you doubt me—
+        </p>
+
+        <p>
+            come back to this:
+        </p>
+
+        <p>
+            I’m not going anywhere.  
+            I’m not looking for someone else.  
+            I’m not slowly fading away.
+        </p>
+
+        <p>
+            I’m still right here… choosing you, quietly but completely.
+        </p>
+    </div>
+
+    <div class="section">
+        <p>
+            You don’t have to be perfect for me.  
+            You don’t have to overthink every little thing.
+        </p>
+
+        <p>
+            Just be you.  
+            That’s already everything I want.
+        </p>
+    </div>
+
+    <button class="button" onclick="showMessage()">
+        Tap this when you need reassurance 💌
+    </button>
+
+    <div id="message" class="hidden">
+        I’m still here. I still want you. I still care about you. Always.
+    </div>
+
+    <div class="signature">
+        — Brian Rodgers ❤️
+        <div class="spiderman">
+            your friendly neighborhood Spider-Man 🕷️
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
